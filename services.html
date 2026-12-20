@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko" data-tko="서비스 · 다온에이아이랩" data-ten="Services · DAON AI Lab">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>서비스 · 다온에이아이랩</title>
+<meta name="claude:search" content="다온에이아이랩 홈페이지의 서비스 페이지입니다. GPU 서버 조달, 서버 시스템 구축, 국내 자체 서버실, GPU 임대의 서버 인프라 서비스와 사내 LLM, 파인튜닝, AI 서비스 개발, MLOps, 데이터 파이프라인의 AI 개발 서비스, 개발 진행 방식, 운영 기준, 이용 고객을 소개합니다.">
+<script>try{if(location.hash==='#en'||(location.hash!=='#ko'&&localStorage.getItem('daon-lang')==='en'))document.documentElement.lang='en'}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <symbol id="logo" viewBox="0 -6 520 84">
+   <text x="65" y="73" text-anchor="middle" font-family="Bodoni Moda, Didot, serif" font-weight="500" font-size="100" fill="currentColor">D</text>
+   <text x="195" y="73" text-anchor="middle" font-family="Bodoni Moda, Didot, serif" font-weight="500" font-size="100" fill="currentColor">A</text>
+   <path fill-rule="evenodd" d="M288 37 a37 37 0 1 0 74 0 a37 37 0 1 0 -74 0 Z M298 37 a27 35.5 0 1 0 54 0 a27 35.5 0 1 0 -54 0 Z" fill="currentColor"/>
+   <path d="M313 48.5 A12 12 0 0 1 337 48.5 Z" fill="currentColor"/>
+   <rect x="300" y="50" width="50" height="1.4" fill="currentColor"/>
+   <text x="455" y="73" text-anchor="middle" font-family="Bodoni Moda, Didot, serif" font-weight="500" font-size="100" fill="currentColor">N</text>
+  </symbol>
+ </defs>
+</svg>
+
+<header class="hdr" id="hdr">
+ <div class="wrap">
+  <a class="brand" href="index.html" aria-label="DAON AI LAB"><svg viewBox="0 -6 840 84" width="240" height="24" aria-hidden="true"><use href="#logo" x="0" y="-6" width="520" height="84"/><text x="572" y="73" font-family="Bodoni Moda, Didot, serif" font-weight="500" font-size="44" letter-spacing="13" fill="currentColor">AI LAB</text></svg></a>
+  <div class="cap">
+   <nav class="nav" id="nav"><a href="about.html"><span class="ko">회사 소개</span><span class="en">About</span></a><a href="projects.html"><span class="ko">프로젝트</span><span class="en">Projects</span></a><a href="platform.html"><span class="ko">플랫폼</span><span class="en">Platform</span></a><a href="services.html" aria-current="page"><span class="ko">서비스</span><span class="en">Services</span></a><a href="index.html#strength"><span class="ko">다온의 강점</span><span class="en">Why DAON</span></a><a class="go" href="index.html#contact"><span class="ko">문의하기</span><span class="en">Contact</span></a></nav>
+   <div class="lang" role="group" aria-label="Language"><button type="button" id="l-ko" lang="ko" aria-pressed="true"><span class="lf">한국어</span><span class="ls">KO</span></button><button type="button" id="l-en" lang="en" aria-pressed="false"><span class="lf">English</span><span class="ls">EN</span></button></div>
+   <button class="menu" id="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+  </div>
+ </div>
+</header>
+<main id="top">
+<section class="phd">
+ <div class="wrap">
+  <div class="crumb"><a href="index.html"><span class="ko">홈</span><span class="en">Home</span></a> / <b><span class="ko">서비스</span><span class="en">Services</span></b></div>
+  <div class="eb">AI infrastructure services</div>
+  <h1><span class="ko">AI 인프라·개발 서비스</span><span class="en">AI infrastructure and development services</span></h1>
+  <p><span class="ko">GPU 서버 조달과 시스템 구축, 서버실 운영, GPU 임대, 그리고 그 위에서 돌아갈 AI 개발까지 맡습니다. 서버를 운영하는 팀이 직접 개발해, 학습 환경 구성부터 배포와 운영까지 한 번에 진행합니다.</span><span class="en">We handle GPU sourcing and system builds, server room operations, GPU rental and the AI development that runs on top. Because the team that runs the servers also writes the code, we take you from training setup to deployment and operations in one go.</span></p>
+  <nav class="jump" aria-label="On this page"><a href="#infra"><span class="ko">서버 인프라</span><span class="en">Server infrastructure</span></a><a href="#dev"><span class="ko">AI 개발</span><span class="en">AI development</span></a><a href="#ops"><span class="ko">운영 기준</span><span class="en">Operations</span></a><a href="#who"><span class="ko">이용 고객</span><span class="en">Who we serve</span></a></nav>
+ </div>
+</section>
+
+<section class="sec" id="infra">
+ <div class="wrap">
+  <div class="head"><div><div class="eb">Server infrastructure</div><h2><span class="ko">서버 인프라: GPU 조달부터 임대까지</span><span class="en">Server infrastructure: from sourcing to rental</span></h2></div><a class="more" href="projects.html"><span class="ko">서버실 진행 보기</span><span class="en">See server room progress</span></a></div>
+  <div class="grid g4"><article class="card"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#7A6338" stroke-width="1.4" aria-hidden="true"><rect x="2" y="7" width="20" height="10" rx="1.5"/><circle cx="8" cy="12" r="2.5"/><circle cx="16" cy="12" r="2.5"/><path d="M5 17v3M19 17v3"/></svg><h3><span class="ko">GPU 서버 조달</span><span class="en">GPU server sourcing</span></h3><p><span class="ko">최신 GPU 서버를 법령에 맞게 들여와, 고객이 쓸 수 있는 상태로 공급합니다.</span><span class="en">We bring in the latest GPU servers lawfully and deliver them ready to use.</span></p><ul><li><span class="ko">B300, H200, RTX PRO 6000 등 GPU 서버 조달</span><span class="en">Sourcing B300, H200, RTX PRO 6000 and more</span></li><li><span class="ko">수입·통관과 KC 등 국내 인증 대응</span><span class="en">Import, customs and Korean certification</span></li><li><span class="ko">구매처 비교와 납기 조율</span><span class="en">Supplier comparison and delivery coordination</span></li></ul></article><article class="card"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#7A6338" stroke-width="1.4" aria-hidden="true"><rect x="3" y="3" width="18" height="6" rx="1"/><rect x="3" y="11" width="18" height="6" rx="1"/><path d="M7 6h.01M7 14h.01M3 21h18"/></svg><h3><span class="ko">서버 시스템 구축</span><span class="en">Server system build</span></h3><p><span class="ko">받은 서버를 바로 가동하지 않고, 검수와 시험을 거쳐 시스템으로 완성합니다.</span><span class="en">Servers are inspected and tested before they become a working system.</span></p><ul><li><span class="ko">입고 검수와 부하 시험</span><span class="en">Incoming inspection and load testing</span></li><li><span class="ko">네트워크·스토리지·냉방 구성</span><span class="en">Network, storage and cooling setup</span></li><li><span class="ko">H100 서버 검수 경험</span><span class="en">Hands-on H100 inspection experience</span></li></ul></article><article class="card"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#7A6338" stroke-width="1.4" aria-hidden="true"><path d="M3 21V9l9-6 9 6v12"/><path d="M8 21v-8h8v8M8 16h8"/></svg><h3><span class="ko">국내 자체 서버실</span><span class="en">Server rooms in Korea</span></h3><p><span class="ko">고밀도 GPU 서버에 맞춘 전력과 냉방, 방진을 갖춘 서버실을 직접 운영합니다.</span><span class="en">We run our own rooms built for the power, cooling and dust control dense GPUs need.</span></p><ul><li><span class="ko">서버실 1곳당 300kW 설계</span><span class="en">300kW design per server room</span></li><li><span class="ko">전원·냉방 이중화 (Tier 3 수준)</span><span class="en">Redundant power and cooling (Tier 3 level)</span></li><li><span class="ko">가스소화, 출입통제, CCTV</span><span class="en">Gas suppression, access control, CCTV</span></li></ul></article><article class="card"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#7A6338" stroke-width="1.4" aria-hidden="true"><path d="M7 18a4 4 0 0 1-.5-7.97A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9z"/><path d="M9 14h6M12 11v6"/></svg><h3><span class="ko">GPU 임대·연산</span><span class="en">GPU rental and compute</span></h3><p><span class="ko">필요한 GPU를 필요한 기간만큼 빌려 학습과 추론에 바로 씁니다.</span><span class="en">Rent the GPUs you need for as long as you need them.</span></p><ul><li><span class="ko">전용 GPU 서버 월 임대</span><span class="en">Monthly dedicated GPU servers</span></li><li><span class="ko">모델 학습과 추론용 연산</span><span class="en">Compute for training and inference</span></li><li><span class="ko">연구용 연산·HPC</span><span class="en">Research computing and HPC</span></li></ul></article></div>
+ </div>
+</section>
+
+<section class="sec tint" id="dev">
+ <div class="wrap">
+  <div class="head"><div><div class="eb">AI &amp; software development</div><h2><span class="ko">서버 위에서 돌아갈 AI와 소프트웨어까지 만듭니다</span><span class="en">We build the AI and software that run on our servers</span></h2><p class="lead"><span class="ko">GPU 서버를 빌려주는 데서 끝나지 않고, 그 위에서 쓸 AI 모델과 서비스를 함께 개발합니다.</span><span class="en">We go beyond renting GPU servers and develop the AI models and services you run on them.</span></p></div></div>
+  <div class="devgrid">
+   <ul class="dlist"><li><h3><span class="ko">사내 LLM·RAG 구축</span><span class="en">In-house LLM and RAG</span></h3><div><p><span class="ko">회사 문서와 데이터로 답하는 사내 AI 비서를 다온 서버실 안에서 구축합니다. 데이터가 외부 AI 서비스로 나가지 않습니다.</span><span class="en">We build an internal AI assistant that answers from your documents and data, inside DAON server rooms. Your data never goes to an outside AI service.</span></p><div class="chips"><span><span class="ko">오픈소스 LLM</span><span class="en">Open-source LLMs</span></span><span><span class="ko">RAG</span><span class="en">RAG</span></span><span><span class="ko">벡터 DB</span><span class="en">Vector DB</span></span></div></div></li><li><h3><span class="ko">AI 모델 학습·파인튜닝</span><span class="en">Model training and fine-tuning</span></h3><div><p><span class="ko">오픈소스 모델을 고객 데이터로 미세조정하고, 평가 기준을 정해 실제 업무 성능을 확인합니다.</span><span class="en">We fine-tune open-source models on your data and set evaluation criteria to check real-world performance.</span></p><div class="chips"><span><span class="ko">PyTorch</span><span class="en">PyTorch</span></span><span><span class="ko">LoRA</span><span class="en">LoRA</span></span><span><span class="ko">분산 학습</span><span class="en">Distributed training</span></span></div></div></li><li><h3><span class="ko">AI 서비스·웹·앱 개발</span><span class="en">AI services, web and apps</span></h3><div><p><span class="ko">모델을 쓰는 화면과 API를 만들어, 직원과 고객이 바로 쓰는 서비스로 완성합니다.</span><span class="en">We build the screens and APIs around the model so staff and customers can use it right away.</span></p><div class="chips"><span><span class="ko">Python</span><span class="en">Python</span></span><span><span class="ko">React</span><span class="en">React</span></span><span><span class="ko">REST API</span><span class="en">REST API</span></span></div></div></li><li><h3><span class="ko">MLOps·GPU 클러스터 운영</span><span class="en">MLOps and GPU clusters</span></h3><div><p><span class="ko">학습 작업 스케줄링, 모니터링, 배포 자동화를 갖춘 GPU 클러스터를 구성하고 운영합니다.</span><span class="en">We set up and run GPU clusters with job scheduling, monitoring and automated deployment.</span></p><div class="chips"><span><span class="ko">Kubernetes</span><span class="en">Kubernetes</span></span><span><span class="ko">Slurm</span><span class="en">Slurm</span></span><span><span class="ko">Docker</span><span class="en">Docker</span></span></div></div></li><li><h3><span class="ko">데이터 파이프라인</span><span class="en">Data pipelines</span></h3><div><p><span class="ko">흩어진 데이터를 모아 정리하고, 학습과 분석에 바로 쓸 수 있는 형태로 만듭니다.</span><span class="en">We gather and clean scattered data into a form ready for training and analysis.</span></p><div class="chips"><span><span class="ko">ETL</span><span class="en">ETL</span></span><span><span class="ko">데이터 정제</span><span class="en">Data cleaning</span></span><span><span class="ko">라벨링</span><span class="en">Labeling</span></span></div></div></li></ul>
+   <aside class="proc">
+    <h3><span class="ko">개발은 이렇게 진행합니다</span><span class="en">How a project runs</span></h3>
+    <ol><li><h4><span class="ko">상담·요구 분석</span><span class="en">Consultation</span></h4><p><span class="ko">풀고 싶은 문제와 데이터, 보안 조건을 듣고 범위를 정합니다.</span><span class="en">We learn the problem, your data and security needs, and agree on scope.</span></p></li><li><h4><span class="ko">설계·견적</span><span class="en">Design and quote</span></h4><p><span class="ko">모델, GPU 사양, 일정과 비용을 함께 제안합니다.</span><span class="en">We propose the model, GPU spec, schedule and cost together.</span></p></li><li><h4><span class="ko">개발·학습</span><span class="en">Build and train</span></h4><p><span class="ko">다온 서버실의 GPU로 학습하고, 중간 결과를 보며 맞춰 갑니다.</span><span class="en">We train on GPUs in DAON server rooms and adjust as results come in.</span></p></li><li><h4><span class="ko">배포·운영</span><span class="en">Deploy and operate</span></h4><p><span class="ko">서비스를 띄운 뒤 모니터링과 개선까지 이어서 맡습니다.</span><span class="en">After launch we keep monitoring and improving the service.</span></p></li></ol>
+    <div class="stack2"><b><span class="ko">주로 쓰는 기술</span><span class="en">Technologies we use</span></b><div class="chips"><span>PyTorch</span><span>CUDA</span><span>vLLM</span><span>Kubernetes</span><span>Slurm</span><span>Docker</span><span>Python</span><span>React</span></div></div>
+   </aside>
+  </div>
+ </div>
+</section>
+
+<section class="sec dark" id="ops">
+ <div class="wrap">
+  <div class="head"><div><div class="eb">Operations</div><h2><span class="ko">운영: 서버실의 가치는 운영에서 나옵니다</span><span class="en">Operations: a server room is only as good as how it is run</span></h2><p class="lead"><span class="ko">GPU는 열과 먼지, 전원 품질에 민감합니다. 다온은 설계 단계부터 운영 기준을 정하고, 모든 서버실에 같은 기준을 적용합니다.</span><span class="en">GPUs are sensitive to heat, dust and power quality. We set operating standards at the design stage and apply them in every room.</span></p></div></div>
+  <div class="grid g4"><div class="dcard"><span class="n"><span class="ko">Tier 3</span><span class="en">Tier 3</span></span><h3><span class="ko">수준 설계 목표</span><span class="en">design target</span></h3><p><span class="ko">전원과 냉방을 이중화해, 설비 하나를 점검하거나 멈춰도 서버가 계속 돌도록 설계합니다.</span><span class="en">Power and cooling are doubled so servers keep running while one unit is serviced or fails.</span></p></div><div class="dcard"><span class="n"><span class="ko">30kW</span><span class="en">30kW</span></span><h3><span class="ko">랙당 전력</span><span class="en">per rack</span></h3><p><span class="ko">B300 서버 2대를 한 랙에 담는 고밀도 구성을 열복도 차폐와 인로우 냉방으로 식힙니다.</span><span class="en">Two B300 servers per rack, cooled with hot-aisle containment and in-row units.</span></p></div><div class="dcard"><span class="n"><span class="ko">F7–F9</span><span class="en">F7–F9</span></span><h3><span class="ko">방진 필터 등급</span><span class="en">filter grade</span></h3><p><span class="ko">먼지 유입을 막는 필터와 양압 관리로 GPU와 팬의 고장을 줄입니다.</span><span class="en">Filters and positive pressure keep dust out and cut GPU and fan failures.</span></p></div><div class="dcard"><span class="n"><span class="ko">국내</span><span class="en">Korea</span></span><h3><span class="ko">데이터 처리</span><span class="en">data processing</span></h3><p><span class="ko">고객 데이터는 국내 자체 서버실 안에서만 학습하고 처리합니다.</span><span class="en">Customer data is trained on and processed only in our rooms in Korea.</span></p></div></div>
+  <h3 class="sub" style="color:#F1EADC"><span class="ko">표준 서비스 구성</span><span class="en">Standard service bundle</span></h3>
+  <div class="grid g5"><article class="dcard"><span class="pill"><span class="ko">기본 연산</span><span class="en">Core compute</span></span><p><span class="ko">GPU 서버, 스토리지, 작업 스케줄러</span><span class="en">GPU servers, storage, job scheduler</span></p></article><article class="dcard"><span class="pill"><span class="ko">사내 AI</span><span class="en">In-house AI</span></span><p><span class="ko">오픈소스 LLM, 문서 연동, 벡터 검색</span><span class="en">Open-source LLM, document links, vector search</span></p></article><article class="dcard"><span class="pill"><span class="ko">데이터</span><span class="en">Data</span></span><p><span class="ko">수집, 정제, 라벨링 파이프라인</span><span class="en">Collection, cleaning, labeling pipelines</span></p></article><article class="dcard"><span class="pill"><span class="ko">보안</span><span class="en">Security</span></span><p><span class="ko">국내 처리, 접근 권한 관리, 출입 기록</span><span class="en">Processing in Korea, access control, entry logs</span></p></article><article class="dcard"><span class="pill"><span class="ko">운영</span><span class="en">Operations</span></span><p><span class="ko">모니터링, 장애 대응, 정기 보고</span><span class="en">Monitoring, incident response, regular reports</span></p></article></div>
+  <p class="note"><span class="ko">구체적인 서비스 수준(가용률, 대응 시간 등)은 고객별 계약에서 정합니다.</span><span class="en">Service levels such as availability and response times are set in each customer contract.</span></p>
+ </div>
+</section>
+
+<section class="sec" id="who">
+ <div class="wrap">
+  <div class="head"><div><div class="eb">Who we serve</div><h2><span class="ko">이런 고객과 함께합니다</span><span class="en">Who we work with</span></h2></div></div>
+  <div class="grid g4"><article class="card"><h3><span class="ko">사내 AI를 원하는 기업</span><span class="en">Companies wanting in-house AI</span></h3><p><span class="ko">민감한 문서와 데이터를 밖으로 내보내지 않고 사내 AI 비서와 업무 자동화를 도입하려는 기업</span><span class="en">Companies adding AI assistants and automation without sending sensitive data outside</span></p></article><article class="card"><h3><span class="ko">AI 스타트업</span><span class="en">AI startups</span></h3><p><span class="ko">모델 학습과 서비스 운영에 GPU가 필요하지만 장비를 직접 사기 부담스러운 팀</span><span class="en">Teams that need GPUs for training and serving but not the capital cost</span></p></article><article class="card"><h3><span class="ko">대학·연구기관</span><span class="en">Universities and labs</span></h3><p><span class="ko">연구 일정에 맞춰 일정 기간 고성능 연산이 필요한 연구실</span><span class="en">Labs needing high-end compute for a set research period</span></p></article><article class="card"><h3><span class="ko">콘텐츠·영상 제작사</span><span class="en">Content and video studios</span></h3><p><span class="ko">렌더링과 생성 AI 작업에 RTX PRO 6000급 GPU가 필요한 제작사</span><span class="en">Studios needing RTX PRO 6000-class GPUs for rendering and generative AI</span></p></article></div>
+  <div class="callout"><h3><span class="ko">앞으로 준비하는 서비스</span><span class="en">Coming next</span></h3><p><span class="ko">클라우드 플랫폼을 통한 시간 단위 GPU 임대와, 업종별로 바로 쓸 수 있는 AI 패키지를 준비하고 있습니다.</span><span class="en">We are preparing hourly GPU rental through a cloud platform and ready-to-use AI packages by industry.</span></p></div>
+ </div>
+</section>
+<section class="ctab">
+ <div class="wrap">
+  <div><h2><span class="ko">GPU 선정부터 AI 개발까지, 편하게 상담하세요.</span><span class="en">From choosing GPUs to building AI, talk to us anytime.</span></h2><p class="en-line">DAON AI LAB · SEOUL</p></div>
+  <div class="cta"><a class="btn" href="index.html#contact"><span class="ko">문의하기</span><span class="en">Contact us</span></a><a class="btn gh" href="services.html"><span class="ko">서비스 보기</span><span class="en">View services</span></a></div>
+ </div>
+</section>
+</main>
+<footer class="ftr">
+ <div class="wrap">
+  <div class="top">
+   <div class="co">
+    <svg viewBox="0 -6 520 84" width="180" height="30" aria-label="DAON"><use href="#logo"/></svg>
+    <p><span class="ko"><strong>주식회사 다온에이아이랩</strong><br>DAON AI Lab Co., Ltd.<br>대표이사 장재윤<br>서울특별시 강동구 천호대로174길 11</span><span class="en"><strong>DAON AI Lab Co., Ltd.</strong><br>주식회사 다온에이아이랩<br>CEO Jang Jaeyun<br>11 Cheonho-daero 174-gil, Gangdong-gu, Seoul, Korea</span></p>
+   </div>
+   <div class="cols">
+    <div><b><span class="ko">회사</span><span class="en">Company</span></b><a href="about.html"><span class="ko">회사 개요</span><span class="en">Company overview</span></a><a href="about.html#brand"><span class="ko">브랜드 이념</span><span class="en">Brand</span></a><a href="about.html#market"><span class="ko">사업 환경</span><span class="en">Business environment</span></a><a href="index.html#strength"><span class="ko">다온의 강점</span><span class="en">Why DAON</span></a></div>
+    <div><b><span class="ko">프로젝트</span><span class="en">Projects</span></b><a href="projects.html#phase1"><span class="ko">1단계 서버실</span><span class="en">Phase 1 server room</span></a><a href="projects.html#phase2"><span class="ko">수도권 확장</span><span class="en">Capital area expansion</span></a><a href="projects.html#roadmap"><span class="ko">로드맵</span><span class="en">Roadmap</span></a><a href="projects.html#sites"><span class="ko">전국 13개 거점</span><span class="en">13 sites nationwide</span></a></div>
+    <div><b><span class="ko">사업</span><span class="en">Business</span></b><a href="platform.html"><span class="ko">컴퓨트 플랫폼</span><span class="en">Compute platform</span></a><a href="services.html#infra"><span class="ko">서버 인프라</span><span class="en">Server infrastructure</span></a><a href="services.html#dev"><span class="ko">AI 개발</span><span class="en">AI development</span></a><a href="services.html#ops"><span class="ko">운영 기준</span><span class="en">Operations</span></a></div>
+    <div><b><span class="ko">지원</span><span class="en">Support</span></b><a href="index.html#contact"><span class="ko">문의하기</span><span class="en">Contact</span></a></div>
+   </div>
+  </div>
+  <div class="btm"><span>&copy; 2026 DAON AI Lab Co., Ltd.</span><span>SEOUL · KOREA · GLOBAL</span></div>
+ </div>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>
